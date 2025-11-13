@@ -1,0 +1,46 @@
+body {
+            position: absolute;
+             left: 32%;
+        }
+        form {
+            position:relative;
+            
+            
+        }
+        fieldset {
+            position: relative;
+
+            
+        }
+         input[type="submit"] {
+            position: relative;
+            left: 35%;
+            
+        }
+
+        #PD{
+
+            background-color: slateblue;
+            font-size: 20px;
+            
+            
+        }
+        #CD {
+            background-color:brown;
+            font-size: 20px;
+        }
+
+        #CDD{
+            background-color: orchid;
+            font-size: 20px;
+        }
+        #Bio {
+            background-color: blueviolet;
+            font-size: 20px;
+        }
+        #Btn{
+            background-color: rgb(110, 20, 194);
+            height: 40px;
+            width: 90px;
+            font-size: 20px;
+        }
